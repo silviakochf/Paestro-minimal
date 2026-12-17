@@ -1,6 +1,6 @@
 # Paestro
 
-Sistema de gestão e Busca Ativa educacional (dados do EducarWeb): chamada em visita, análise de frequência e relatório consolidado.
+Sistema de gestão e Busca Ativa educacional (dados do EducarWeb): chamada em visita, análise de frequência e relatórios consolidados.
 
 ## Google Drive via Apps Script (sem API/Service Account)
 
